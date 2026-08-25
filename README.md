@@ -1,8 +1,6 @@
 # Latency & Cythonization — Quant Developer (Advanced)
 
-*Quant Developer · Advanced · Flask + Plotly*
-
-A hands-on project on **performance engineering for quants**. It teaches you to:
+A hands-on project on **performance engineering for quants**. It taught me:
 
 1. **Measure latency rigorously** — compare algorithm implementations, relate
    wall-clock time to big-O, and see how latency scales with input size.
